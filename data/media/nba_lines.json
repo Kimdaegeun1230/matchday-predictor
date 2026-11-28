@@ -358,5 +358,45 @@
   "away": "Oklahoma City Thunder",
   "date": "2026-11-10",
   "set_at": "2026-11-10T12:35+00:00"
+ },
+ "21718204": {
+  "line": 215.5,
+  "model_total": 215.1,
+  "home": "Washington Wizards",
+  "away": "Orlando Magic",
+  "date": "2026-11-28",
+  "set_at": "2026-11-28T13:17+00:00"
+ },
+ "21718205": {
+  "line": 204.5,
+  "model_total": 204.9,
+  "home": "Charlotte Hornets",
+  "away": "Brooklyn Nets",
+  "date": "2026-11-28",
+  "set_at": "2026-11-28T13:17+00:00"
+ },
+ "21718206": {
+  "line": 229.5,
+  "model_total": 229.1,
+  "home": "Chicago Bulls",
+  "away": "Indiana Pacers",
+  "date": "2026-11-28",
+  "set_at": "2026-11-28T13:17+00:00"
+ },
+ "21718207": {
+  "line": 218.5,
+  "model_total": 218.3,
+  "home": "Milwaukee Bucks",
+  "away": "Oklahoma City Thunder",
+  "date": "2026-11-28",
+  "set_at": "2026-11-28T13:17+00:00"
+ },
+ "21718208": {
+  "line": 218.5,
+  "model_total": 218.3,
+  "home": "Houston Rockets",
+  "away": "Philadelphia 76ers",
+  "date": "2026-11-28",
+  "set_at": "2026-11-28T13:17+00:00"
  }
 }

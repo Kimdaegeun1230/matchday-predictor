@@ -571,6 +571,58 @@
    "url": "https://sports.yahoo.com/articles/predicting-result-knicks-13-remaining-210005109.html",
    "headline": "Predicting the Result of Knicks' 13 Remaining Games in November",
    "collected_at": "2026-11-10T12:37:52+00:00"
+  },
+  {
+   "fixture_id": "21718207",
+   "home": "Milwaukee Bucks",
+   "away": "Oklahoma City Thunder",
+   "kickoff": "2026-11-29T01:00+00:00",
+   "outlet": "The Oklahoman",
+   "author": "Justin Martinez",
+   "home_goals": 109,
+   "away_goals": 105,
+   "url": "https://sports.yahoo.com/nba/articles/channel-thunder-vs-bucks-tv-110541535.html",
+   "headline": "What channel is Thunder vs Bucks on TV tonight? Time, NBA schedule, injury report",
+   "collected_at": "2026-11-28T13:20:04+00:00"
+  },
+  {
+   "fixture_id": "21718214",
+   "home": "New York Knicks",
+   "away": "Atlanta Hawks",
+   "kickoff": "2026-11-29T23:00+00:00",
+   "outlet": "SI (Knicks On SI)",
+   "author": "Kento Kato",
+   "home_goals": 109,
+   "away_goals": 124,
+   "url": "https://www.si.com/nba/knicks/onsi/predicting-result-knicks-13-remaining-games-november-01m6bhsxtw58",
+   "headline": "Predicting the Result of Knicks' 13 Remaining Games in November",
+   "collected_at": "2026-11-28T13:20:04+00:00"
+  },
+  {
+   "fixture_id": "21718157",
+   "home": "New York Knicks",
+   "away": "Portland Trail Blazers",
+   "kickoff": "2026-11-22T00:30+00:00",
+   "outlet": "SI (Knicks On SI)",
+   "author": "Kento Kato",
+   "home_goals": 126,
+   "away_goals": 123,
+   "url": "https://www.si.com/nba/knicks/onsi/predicting-result-knicks-13-remaining-games-november-01m6bhsxtw58",
+   "headline": "Predicting the Result of Knicks' 13 Remaining Games in November",
+   "collected_at": "2026-11-28T13:20:04+00:00"
+  },
+  {
+   "fixture_id": "21718159",
+   "home": "Minnesota Timberwolves",
+   "away": "Memphis Grizzlies",
+   "kickoff": "2026-11-22T01:00+00:00",
+   "outlet": "Fadeaway World",
+   "author": "Fran Leiva",
+   "home_goals": 113,
+   "away_goals": 108,
+   "url": "https://sports.yahoo.com/articles/timberwolves-vs-grizzlies-prediction-preview-150541503.html",
+   "headline": "Timberwolves vs. Grizzlies Prediction: Preview, Injury Report, Advantages, X-Factors",
+   "collected_at": "2026-11-28T13:20:04+00:00"
   }
  ],
  "collected": {
@@ -691,6 +743,26 @@
   "21718087": "2026-11-10T12:37:52+00:00",
   "21718088": "2026-11-10T12:37:52+00:00",
   "21718089": "2026-11-10T12:37:52+00:00",
-  "21718090": "2026-11-10T12:37:52+00:00"
+  "21718090": "2026-11-10T12:37:52+00:00",
+  "21718204": "2026-11-28T13:20:04+00:00",
+  "21718205": "2026-11-28T13:20:04+00:00",
+  "21718206": "2026-11-28T13:20:04+00:00",
+  "21718207": "2026-11-28T13:20:04+00:00",
+  "21718208": "2026-11-28T13:20:04+00:00",
+  "21718209": "2026-11-28T13:20:04+00:00",
+  "21718210": "2026-11-28T13:20:04+00:00",
+  "21718211": "2026-11-28T13:20:04+00:00",
+  "21718212": "2026-11-28T13:20:04+00:00",
+  "21718213": "2026-11-28T13:20:04+00:00",
+  "21718214": "2026-11-28T13:20:04+00:00",
+  "21718215": "2026-11-28T13:20:04+00:00",
+  "21718216": "2026-11-28T13:20:04+00:00",
+  "21718217": "2026-11-28T13:20:04+00:00",
+  "21718218": "2026-11-28T13:20:04+00:00",
+  "21718156": "2026-11-28T13:20:04+00:00",
+  "21718157": "2026-11-28T13:20:04+00:00",
+  "21718158": "2026-11-28T13:20:04+00:00",
+  "21718159": "2026-11-28T13:20:04+00:00",
+  "21718160": "2026-11-28T13:20:04+00:00"
  }
 }
