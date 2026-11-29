@@ -398,5 +398,85 @@
   "away": "Philadelphia 76ers",
   "date": "2026-11-28",
   "set_at": "2026-11-28T13:17+00:00"
+ },
+ "21718212": {
+  "line": 238.5,
+  "model_total": 238.5,
+  "home": "Cleveland Cavaliers",
+  "away": "Miami Heat",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718209": {
+  "line": 225.5,
+  "model_total": 225.4,
+  "home": "Memphis Grizzlies",
+  "away": "Los Angeles Lakers",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718210": {
+  "line": 205.5,
+  "model_total": 205.2,
+  "home": "San Antonio Spurs",
+  "away": "Boston Celtics",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718211": {
+  "line": 220.5,
+  "model_total": 220.0,
+  "home": "Utah Jazz",
+  "away": "Phoenix Suns",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718213": {
+  "line": 202.5,
+  "model_total": 202.3,
+  "home": "Detroit Pistons",
+  "away": "Orlando Magic",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718214": {
+  "line": 202.5,
+  "model_total": 202.8,
+  "home": "New York Knicks",
+  "away": "Atlanta Hawks",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718215": {
+  "line": 222.5,
+  "model_total": 222.0,
+  "home": "Toronto Raptors",
+  "away": "Denver Nuggets",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718216": {
+  "line": 224.5,
+  "model_total": 224.8,
+  "home": "Portland Trail Blazers",
+  "away": "New Orleans Pelicans",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718217": {
+  "line": 211.5,
+  "model_total": 211.0,
+  "home": "Golden State Warriors",
+  "away": "LA Clippers",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718218": {
+  "line": 210.5,
+  "model_total": 210.6,
+  "home": "Sacramento Kings",
+  "away": "Minnesota Timberwolves",
+  "date": "2026-11-29",
+  "set_at": "2026-11-29T13:17+00:00"
  }
 }
