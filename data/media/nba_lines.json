@@ -478,5 +478,61 @@
   "away": "Minnesota Timberwolves",
   "date": "2026-11-29",
   "set_at": "2026-11-29T13:17+00:00"
+ },
+ "21718219": {
+  "line": 210.5,
+  "model_total": 210.8,
+  "home": "Charlotte Hornets",
+  "away": "Washington Wizards",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718220": {
+  "line": 214.5,
+  "model_total": 214.2,
+  "home": "Detroit Pistons",
+  "away": "Denver Nuggets",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718221": {
+  "line": 219.5,
+  "model_total": 219.3,
+  "home": "Brooklyn Nets",
+  "away": "Oklahoma City Thunder",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718222": {
+  "line": 225.5,
+  "model_total": 225.8,
+  "home": "Houston Rockets",
+  "away": "Los Angeles Lakers",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718223": {
+  "line": 210.5,
+  "model_total": 210.1,
+  "home": "Dallas Mavericks",
+  "away": "Boston Celtics",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718224": {
+  "line": 218.5,
+  "model_total": 218.2,
+  "home": "Milwaukee Bucks",
+  "away": "San Antonio Spurs",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718225": {
+  "line": 218.5,
+  "model_total": 218.0,
+  "home": "Sacramento Kings",
+  "away": "New Orleans Pelicans",
+  "date": "2026-11-30",
+  "set_at": "2026-11-30T13:17+00:00"
  }
 }
