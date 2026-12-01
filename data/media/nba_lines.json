@@ -534,5 +534,69 @@
   "away": "New Orleans Pelicans",
   "date": "2026-11-30",
   "set_at": "2026-11-30T13:17+00:00"
+ },
+ "21718226": {
+  "line": 225.5,
+  "model_total": 225.2,
+  "home": "Cleveland Cavaliers",
+  "away": "Indiana Pacers",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718227": {
+  "line": 217.5,
+  "model_total": 217.0,
+  "home": "Philadelphia 76ers",
+  "away": "Memphis Grizzlies",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718228": {
+  "line": 229.5,
+  "model_total": 229.5,
+  "home": "Miami Heat",
+  "away": "Atlanta Hawks",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718229": {
+  "line": 215.5,
+  "model_total": 215.4,
+  "home": "Chicago Bulls",
+  "away": "New York Knicks",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718230": {
+  "line": 216.5,
+  "model_total": 216.3,
+  "home": "Houston Rockets",
+  "away": "Toronto Raptors",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718231": {
+  "line": 220.5,
+  "model_total": 220.4,
+  "home": "Phoenix Suns",
+  "away": "LA Clippers",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718233": {
+  "line": 209.5,
+  "model_total": 209.6,
+  "home": "Golden State Warriors",
+  "away": "Utah Jazz",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
+ },
+ "21718232": {
+  "line": 207.5,
+  "model_total": 207.4,
+  "home": "Portland Trail Blazers",
+  "away": "Minnesota Timberwolves",
+  "date": "2026-12-01",
+  "set_at": "2026-12-01T13:17+00:00"
  }
 }
