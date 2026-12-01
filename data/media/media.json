@@ -3626,6 +3626,19 @@
    "url": "https://www.skysports.com/football/news/13611640/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-arsenal-liverpool-vs-manchester-united-and-much-more",
    "headline": "Premier League predictions & Jones Knows' best bets: Newcastle vs Arsenal, Liverpool vs Manchester United and much more!",
    "collected_at": "2026-11-30T09:14:50+00:00"
+  },
+  {
+   "fixture_id": "70094534",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "kickoff": "2026-12-01T20:00+00:00",
+   "outlet": "Sports Mole",
+   "author": "Saikat Mandal",
+   "home_goals": 1,
+   "away_goals": 1,
+   "url": "https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html",
+   "headline": "Preview: Coventry City vs Ipswich Town - prediction, team news, lineups",
+   "collected_at": "2026-12-01T09:13:26+00:00"
   }
  ],
  "collected": {
@@ -3685,7 +3698,7 @@
   "282712840": "2026-11-29T09:16:11+00:00",
   "1056823729": "2026-11-29T09:16:11+00:00",
   "1860768452": "2026-11-29T09:16:11+00:00",
-  "70094534": "2026-11-29T09:16:11+00:00",
+  "70094534": "2026-12-01T09:13:26+00:00",
   "426941171": "2026-11-29T09:16:11+00:00",
   "1268359115": "2026-11-29T09:16:11+00:00",
   "1867691889": "2026-11-29T09:16:11+00:00",
@@ -3707,6 +3720,7 @@
   "2049037918": "2026-11-30T09:14:50+00:00",
   "784415363": "2026-11-30T09:14:50+00:00",
   "1983396886": "2026-11-30T09:14:50+00:00",
-  "1642726168": "2026-11-30T09:14:50+00:00"
+  "1642726168": "2026-11-30T09:14:50+00:00",
+  "384663688": "2026-12-01T09:13:26+00:00"
  }
 }
