@@ -686,5 +686,29 @@
   "away": "Minnesota Timberwolves",
   "date": "2026-12-02",
   "set_at": "2026-12-02T13:16+00:00"
+ },
+ "21718245": {
+  "line": 233.5,
+  "model_total": 233.7,
+  "home": "Miami Heat",
+  "away": "Washington Wizards",
+  "date": "2026-12-03",
+  "set_at": "2026-12-03T13:21+00:00"
+ },
+ "21718246": {
+  "line": 229.5,
+  "model_total": 229.9,
+  "home": "Chicago Bulls",
+  "away": "Cleveland Cavaliers",
+  "date": "2026-12-03",
+  "set_at": "2026-12-03T13:21+00:00"
+ },
+ "21718248": {
+  "line": 213.5,
+  "model_total": 213.3,
+  "home": "Portland Trail Blazers",
+  "away": "Utah Jazz",
+  "date": "2026-12-03",
+  "set_at": "2026-12-03T13:21+00:00"
  }
 }

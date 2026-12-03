@@ -974,6 +974,32 @@
    "url": "https://sports.yahoo.com/nba/articles/trail-blazers-vs-warriors-prediction-172404407.html",
    "headline": "Trail Blazers vs. Warriors Prediction: Preview, Injury Report, Advantages, X-Factors",
    "collected_at": "2026-12-02T13:17:57+00:00"
+  },
+  {
+   "fixture_id": "24974479",
+   "home": "Atlanta Hawks",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2026-12-05T00:00+00:00",
+   "outlet": "ClutchPoints",
+   "author": "Bailey Bassett",
+   "home_goals": 107,
+   "away_goals": 106,
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-schedule-predictions-183229087.html",
+   "headline": "NBA Cup 2026: Schedule, predictions for knockout stage",
+   "collected_at": "2026-12-03T13:22:50+00:00"
+  },
+  {
+   "fixture_id": "24974480",
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "kickoff": "2026-12-05T02:30+00:00",
+   "outlet": "ClutchPoints",
+   "author": "Bailey Bassett",
+   "home_goals": 102,
+   "away_goals": 114,
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-schedule-predictions-183229087.html",
+   "headline": "NBA Cup 2026: Schedule, predictions for knockout stage",
+   "collected_at": "2026-12-03T13:22:50+00:00"
   }
  ],
  "collected": {
@@ -1183,6 +1209,8 @@
   "21718200": "2026-12-02T13:17:57+00:00",
   "21718201": "2026-12-02T13:17:57+00:00",
   "21718202": "2026-12-02T13:17:57+00:00",
-  "21718203": "2026-12-02T13:17:57+00:00"
+  "21718203": "2026-12-02T13:17:57+00:00",
+  "24974479": "2026-12-03T13:22:50+00:00",
+  "24974480": "2026-12-03T13:22:50+00:00"
  }
 }
