@@ -3912,6 +3912,45 @@
    "url": "https://www.sportinglife.com/football/news/jake-osgathorpes-premier-league-tips-and-predictions-2627-thursday-matchday-13/235798",
    "headline": "Jake Osgathorpe's Premier League tips and predictions: 26/27 Thursday Matchday 13",
    "collected_at": "2026-12-03T09:14:13+00:00"
+  },
+  {
+   "fixture_id": "893796258",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "outlet": "Sky Sports",
+   "author": "Lewis Jones",
+   "home_goals": 1,
+   "away_goals": 1,
+   "url": "https://www.skysports.com/football/news/13619635/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+   "headline": "Premier League predictions & Jones Knows' best bets: Newcastle vs Sunderland, Tottenham vs Arsenal and more!",
+   "collected_at": "2026-12-04T09:13:29+00:00"
+  },
+  {
+   "fixture_id": "1698612489",
+   "home": "Everton",
+   "away": "Fulham",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "outlet": "Sky Sports",
+   "author": "Lewis Jones",
+   "home_goals": 2,
+   "away_goals": 1,
+   "url": "https://www.skysports.com/football/news/13619635/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+   "headline": "Premier League predictions & Jones Knows' best bets: Newcastle vs Sunderland, Tottenham vs Arsenal and more!",
+   "collected_at": "2026-12-04T09:13:29+00:00"
+  },
+  {
+   "fixture_id": "451082981",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "kickoff": "2026-12-06T16:30+00:00",
+   "outlet": "Sky Sports",
+   "author": "Lewis Jones",
+   "home_goals": 2,
+   "away_goals": 1,
+   "url": "https://www.skysports.com/football/news/13619635/premier-league-predictions-and-jones-knows-best-bets-newcastle-vs-sunderland-tottenham-vs-arsenal-and-more",
+   "headline": "Premier League predictions & Jones Knows' best bets: Newcastle vs Sunderland, Tottenham vs Arsenal and more!",
+   "collected_at": "2026-12-04T09:13:29+00:00"
   }
  ],
  "collected": {
@@ -4001,6 +4040,9 @@
   "276255890": "2026-12-03T09:14:13+00:00",
   "1627786503": "2026-12-03T09:14:13+00:00",
   "158863145": "2026-12-03T09:14:13+00:00",
-  "1079230807": "2026-12-03T09:14:13+00:00"
+  "1079230807": "2026-12-03T09:14:13+00:00",
+  "893796258": "2026-12-04T09:13:29+00:00",
+  "1698612489": "2026-12-04T09:13:29+00:00",
+  "451082981": "2026-12-04T09:13:29+00:00"
  }
 }
