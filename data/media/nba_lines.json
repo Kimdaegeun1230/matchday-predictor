@@ -710,5 +710,21 @@
   "away": "Utah Jazz",
   "date": "2026-12-03",
   "set_at": "2026-12-03T13:21+00:00"
+ },
+ "24974479": {
+  "line": 216.5,
+  "model_total": 216.4,
+  "home": "Atlanta Hawks",
+  "away": "Philadelphia 76ers",
+  "date": "2026-12-04",
+  "set_at": "2026-12-04T13:16+00:00"
+ },
+ "24974480": {
+  "line": 219.5,
+  "model_total": 219.2,
+  "home": "Dallas Mavericks",
+  "away": "San Antonio Spurs",
+  "date": "2026-12-04",
+  "set_at": "2026-12-04T13:16+00:00"
  }
 }

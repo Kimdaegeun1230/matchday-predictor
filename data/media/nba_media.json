@@ -1000,6 +1000,32 @@
    "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-schedule-predictions-183229087.html",
    "headline": "NBA Cup 2026: Schedule, predictions for knockout stage",
    "collected_at": "2026-12-03T13:22:50+00:00"
+  },
+  {
+   "fixture_id": "24974481",
+   "home": "Detroit Pistons",
+   "away": "Boston Celtics",
+   "kickoff": "2026-12-06T00:30+00:00",
+   "outlet": "ClutchPoints",
+   "author": "Bailey Bassett",
+   "home_goals": 112,
+   "away_goals": 109,
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-schedule-predictions-183229087.html",
+   "headline": "NBA Cup 2026: Schedule, predictions for knockout stage",
+   "collected_at": "2026-12-04T13:17:59+00:00"
+  },
+  {
+   "fixture_id": "24974482",
+   "home": "Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "kickoff": "2026-12-06T03:00+00:00",
+   "outlet": "ClutchPoints",
+   "author": "Bailey Bassett",
+   "home_goals": 123,
+   "away_goals": 109,
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-2026-schedule-predictions-183229087.html",
+   "headline": "NBA Cup 2026: Schedule, predictions for knockout stage",
+   "collected_at": "2026-12-04T13:17:59+00:00"
   }
  ],
  "collected": {
@@ -1211,6 +1237,8 @@
   "21718202": "2026-12-02T13:17:57+00:00",
   "21718203": "2026-12-02T13:17:57+00:00",
   "24974479": "2026-12-03T13:22:50+00:00",
-  "24974480": "2026-12-03T13:22:50+00:00"
+  "24974480": "2026-12-03T13:22:50+00:00",
+  "24974481": "2026-12-04T13:17:59+00:00",
+  "24974482": "2026-12-04T13:17:59+00:00"
  }
 }
