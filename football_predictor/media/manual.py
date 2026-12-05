@@ -1,7 +1,7 @@
 """API 키 없이 매체 예측을 모으는 경로: 예약 실행되는 Claude(이 PC의 Claude 앱)가 직접 검색한다.
 
   1. media-due    → 수집할 경기 목록을 JSON 으로 내보냄 (fixture_id 포함)
-  2. (Claude 가 영국·국내 매체를 검색해 found.json 작성)
+  2. (Claude 가 영국·미국·국내 매체를 검색해 found.json 작성)
   3. media-import → found.json 을 검사(허용 매체 링크, 알려진 경기, 스코어 범위)해 media.json 에 합침
 
 검사 규칙은 API 경로(MediaCollector)와 같은 함수를 쓴다.
@@ -36,7 +36,7 @@ def export_due(coordinator, league_key: str, out_path: Path, max_days: int = 4,
         "allowed_domains": MEDIA_DOMAINS,
         "fixtures": fixtures,
         "found_format": [{"fixture_id": "위 목록의 fixture_id", "outlet": "Sports Mole", "author": "기자 이름",
-                          "home_goals": 2, "away_goals": 1, "url": "https://www.bbc.co.uk/sport/...",
+                          "home_goals": 2, "away_goals": 1, "url": "https://www.sportsmole.co.uk/football/...",
                           "headline": "기사 제목"}],
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)

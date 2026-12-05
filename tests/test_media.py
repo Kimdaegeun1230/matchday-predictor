@@ -73,6 +73,7 @@ class CollectorTest(unittest.TestCase):
         self.assertEqual(first["tools"][0]["type"], "web_search_20260209")
         self.assertIn("skysports.com", first["tools"][0]["allowed_domains"])
         self.assertIn("interfootball.co.kr", first["tools"][0]["allowed_domains"])  # 국내 매체
+        self.assertIn("si.com", first["tools"][0]["allowed_domains"])           # 미국 SI
         self.assertNotIn("bbc.co.uk", first["tools"][0]["allowed_domains"])  # AI 접근 차단 매체는 넣지 않음
         self.assertNotIn("naver.com", first["tools"][0]["allowed_domains"])
         self.assertEqual(first["tools"][1]["input_schema"]["properties"]["predictions"]["items"]
