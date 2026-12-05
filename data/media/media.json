@@ -4458,6 +4458,58 @@
    "url": "https://www.si.com/soccer/premier-league-predictions-arsenal-rivals-tottenham-chelsea-liverpool-gameweek-14-2026-27",
    "headline": "Premier League Predictions: Arsenal at Rivals Tottenham, Chelsea Entertain Liverpool",
    "collected_at": "2026-12-05T11:32:46+00:00"
+  },
+  {
+   "fixture_id": "1856707140",
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "kickoff": "2026-12-05T12:30+00:00",
+   "outlet": "FourFourTwo",
+   "author": "James Roberts",
+   "home_goals": 1,
+   "away_goals": 2,
+   "url": "https://www.fourfourtwo.com/competition/watch-chelsea-vs-liverpool-premier-league-2026-27-free",
+   "headline": "How to watch Chelsea vs Liverpool for FREE: Live streams, TV channels, team news and predictions for Premier League early kick-off",
+   "collected_at": "2026-12-05T14:23:02+00:00"
+  },
+  {
+   "fixture_id": "141059780",
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "kickoff": "2026-12-05T15:00+00:00",
+   "outlet": "FourFourTwo",
+   "author": "Matthew Holt",
+   "home_goals": 3,
+   "away_goals": 0,
+   "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-ipswich-town-premier-league-3pm-kick-off",
+   "headline": "How to watch Leeds United vs Ipswich Town: live stream details and TV channels for Premier League 3pm kick-off",
+   "collected_at": "2026-12-05T14:23:02+00:00"
+  },
+  {
+   "fixture_id": "276255890",
+   "home": "Bournemouth",
+   "away": "Hull City",
+   "kickoff": "2026-12-05T15:00+00:00",
+   "outlet": "FourFourTwo",
+   "author": "James Roberts",
+   "home_goals": 2,
+   "away_goals": 0,
+   "url": "https://www.fourfourtwo.com/competition/watch-bournemouth-vs-hull-city-premier-league-2026-27",
+   "headline": "Can I watch Bournemouth vs Hull City on TV? Live streams and broadcast details for Premier League clash",
+   "collected_at": "2026-12-05T14:23:02+00:00"
+  },
+  {
+   "fixture_id": "1698612489",
+   "home": "Everton",
+   "away": "Fulham",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "outlet": "Football365",
+   "author": "Nathan Egerton",
+   "home_goals": 1,
+   "away_goals": 1,
+   "url": "https://www.football365.com/match-preview/everton-vs-fulham-prediction-points-to-be-shared-as-team-news-revealed",
+   "headline": "Everton vs Fulham prediction: Points to be shared as team news revealed",
+   "collected_at": "2026-12-05T14:23:02+00:00"
   }
  ],
  "collected": {
@@ -4541,15 +4593,15 @@
   "1983396886": "2026-11-30T09:14:50+00:00",
   "1642726168": "2026-11-30T09:14:50+00:00",
   "384663688": "2026-12-03T09:14:13+00:00",
-  "1856707140": "2026-12-05T11:32:46+00:00",
-  "131071543": "2026-12-05T11:32:46+00:00",
-  "141059780": "2026-12-05T11:32:46+00:00",
-  "276255890": "2026-12-05T11:32:46+00:00",
-  "1627786503": "2026-12-05T11:32:46+00:00",
-  "158863145": "2026-12-05T11:32:46+00:00",
-  "1079230807": "2026-12-05T11:32:46+00:00",
-  "893796258": "2026-12-05T11:32:46+00:00",
-  "1698612489": "2026-12-05T11:32:46+00:00",
-  "451082981": "2026-12-05T11:32:46+00:00"
+  "1856707140": "2026-12-05T14:23:02+00:00",
+  "131071543": "2026-12-05T14:23:02+00:00",
+  "141059780": "2026-12-05T14:23:02+00:00",
+  "276255890": "2026-12-05T14:23:02+00:00",
+  "1627786503": "2026-12-05T14:23:02+00:00",
+  "158863145": "2026-12-05T14:23:02+00:00",
+  "1079230807": "2026-12-05T14:23:02+00:00",
+  "893796258": "2026-12-05T14:23:02+00:00",
+  "1698612489": "2026-12-05T14:23:02+00:00",
+  "451082981": "2026-12-05T14:23:02+00:00"
  }
 }
