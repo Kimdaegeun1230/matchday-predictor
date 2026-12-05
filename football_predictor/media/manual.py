@@ -35,7 +35,7 @@ def export_due(coordinator, league_key: str, out_path: Path, max_days: int = 4,
         "sport": "football",
         "allowed_domains": MEDIA_DOMAINS,
         "fixtures": fixtures,
-        "found_format": [{"fixture_id": "위 목록의 fixture_id", "outlet": "BBC Sport", "author": "Chris Sutton",
+        "found_format": [{"fixture_id": "위 목록의 fixture_id", "outlet": "Sports Mole", "author": "기자 이름",
                           "home_goals": 2, "away_goals": 1, "url": "https://www.bbc.co.uk/sport/...",
                           "headline": "기사 제목"}],
     }

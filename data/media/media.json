@@ -4250,6 +4250,84 @@
    "url": "https://www.goal.com/en-ca/betting/tips/brentford-vs-manchester-city-predictions-05-12-2026/A%3Abltbda8988efefb029c",
    "headline": "Brentford vs Manchester City predictions: Bees to pick up a point",
    "collected_at": "2026-12-05T09:14:18+00:00"
+  },
+  {
+   "fixture_id": "451082981",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "kickoff": "2026-12-06T16:30+00:00",
+   "outlet": "Sports Mole",
+   "author": "Calum Burrowes",
+   "home_goals": 1,
+   "away_goals": 2,
+   "url": "https://www.sportsmole.co.uk/football/spurs/north-london-derby/preview/spurs-vs-arsenal-prediction-team-news-lineups_610554.html",
+   "headline": "Preview: Tottenham Hotspur vs Arsenal - prediction, team news, lineups",
+   "collected_at": "2026-12-05T11:25:20+00:00"
+  },
+  {
+   "fixture_id": "451082981",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "kickoff": "2026-12-06T16:30+00:00",
+   "outlet": "Sporting Life",
+   "author": "Tom Carnduff",
+   "home_goals": 1,
+   "away_goals": 1,
+   "url": "https://www.sportinglife.com/football/news/super-sunday-tips-tottenham-vs-arsenal-in-the-north-london-derby-predictions-and-preview/235841",
+   "headline": "Super Sunday tips: Tottenham vs Arsenal in the North London derby predictions and preview",
+   "collected_at": "2026-12-05T11:25:20+00:00"
+  },
+  {
+   "fixture_id": "451082981",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "kickoff": "2026-12-06T16:30+00:00",
+   "outlet": "Squawka",
+   "author": "Anthony Eadson",
+   "home_goals": 1,
+   "away_goals": 2,
+   "url": "https://www.squawka.com/en/news/previews/tottenham-vs-arsenal-predictions-betting-tips-06-12-26/",
+   "headline": "Tottenham vs Arsenal predictions and betting tips: Gunners to rule north London again",
+   "collected_at": "2026-12-05T11:25:20+00:00"
+  },
+  {
+   "fixture_id": "451082981",
+   "home": "Tottenham Hotspur",
+   "away": "Arsenal",
+   "kickoff": "2026-12-06T16:30+00:00",
+   "outlet": "GOAL",
+   "author": "Mark Richard Sochon",
+   "home_goals": 0,
+   "away_goals": 1,
+   "url": "https://www.goal.com/en-in/betting/tips/tottenham-hotspur-vs-arsenal-predictions-06-12-2026/A%3Ablt0873657a08746ccd",
+   "headline": "Tottenham vs Arsenal Predictions: North London Stays Red",
+   "collected_at": "2026-12-05T11:25:20+00:00"
+  },
+  {
+   "fixture_id": "1698612489",
+   "home": "Everton",
+   "away": "Fulham",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "outlet": "Sports Mole",
+   "author": "Ellis Stevens",
+   "home_goals": 2,
+   "away_goals": 1,
+   "url": "https://www.sportsmole.co.uk/football/everton/preview/everton-vs-fulham-prediction-team-news-lineups_610516.html",
+   "headline": "Preview: Everton vs Fulham - prediction, team news, lineups",
+   "collected_at": "2026-12-05T11:25:20+00:00"
+  },
+  {
+   "fixture_id": "893796258",
+   "home": "Newcastle United",
+   "away": "Sunderland",
+   "kickoff": "2026-12-06T14:00+00:00",
+   "outlet": "Sports Mole",
+   "author": "Ellis Stevens",
+   "home_goals": 2,
+   "away_goals": 1,
+   "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-sunderland-prediction-team-news-lineups_610519.html",
+   "headline": "Preview: Newcastle United vs Sunderland - prediction, team news, lineups",
+   "collected_at": "2026-12-05T11:25:20+00:00"
   }
  ],
  "collected": {
@@ -4340,8 +4418,8 @@
   "1627786503": "2026-12-05T09:14:18+00:00",
   "158863145": "2026-12-05T09:14:18+00:00",
   "1079230807": "2026-12-05T09:14:18+00:00",
-  "893796258": "2026-12-04T09:13:29+00:00",
-  "1698612489": "2026-12-04T09:13:29+00:00",
-  "451082981": "2026-12-04T09:13:29+00:00"
+  "893796258": "2026-12-05T11:25:20+00:00",
+  "1698612489": "2026-12-05T11:25:20+00:00",
+  "451082981": "2026-12-05T11:25:20+00:00"
  }
 }

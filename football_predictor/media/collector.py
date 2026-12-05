@@ -53,7 +53,7 @@ def _record_tool(fixture_ids: list[str]) -> dict:
                         "type": "object",
                         "properties": {
                             "fixture_id": {"type": "string", "enum": fixture_ids},
-                            "outlet": {"type": "string", "description": "Outlet name, e.g. BBC Sport"},
+                            "outlet": {"type": "string", "description": "Outlet name, e.g. Sports Mole"},
                             "author": {"type": "string", "description": "Pundit or columnist name"},
                             "home_goals": {"type": "integer"},
                             "away_goals": {"type": "integer"},

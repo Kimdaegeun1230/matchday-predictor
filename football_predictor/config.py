@@ -92,7 +92,9 @@ MEDIA_EFFORT = os.environ.get("MEDIA_EFFORT", "medium")
 # BBC, Guardian, Telegraph, Times, Independent, Mail, Mirror, Standard, Sun, Express, talkSPORT, Reach 지역지,
 # The Athletic(nytimes.com)은 AI 접근을 막아 두었으므로(2026-10 확인) 넣지 않는다 — 넣으면 웹 검색 요청이 400 으로 실패.
 MEDIA_DOMAINS = [
-    # 경기마다 스코어 예측을 내는 영국 매체
+    # 경기마다 스코어 예측을 내는 영국 매체.
+    # BBC·가디언·미러·더선·데일리메일·토크스포츠·스탠더드·인디펜던트·텔레그래프·타임스·메트로·익스프레스는
+    # AI 접근 차단(2026-12 확인)이라 넣지 않음. 레이싱포스트는 베팅 팁만 있고 스코어 예측이 없어 제외.
     "sportsmole.co.uk", "whoscored.com", "squawka.com", "skysports.com", "sportinglife.com",
     # 프리뷰·칼럼에 예측이 실리는 영국 매체
     "espn.co.uk", "eurosport.co.uk", "fourfourtwo.com", "football365.com", "planetfootball.com",
