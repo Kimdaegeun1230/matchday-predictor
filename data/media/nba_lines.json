@@ -726,5 +726,21 @@
   "away": "San Antonio Spurs",
   "date": "2026-12-04",
   "set_at": "2026-12-04T13:16+00:00"
+ },
+ "24974481": {
+  "line": 202.5,
+  "model_total": 202.9,
+  "home": "Detroit Pistons",
+  "away": "Boston Celtics",
+  "date": "2026-12-05",
+  "set_at": "2026-12-05T13:13+00:00"
+ },
+ "24974482": {
+  "line": 211.5,
+  "model_total": 211.2,
+  "home": "Portland Trail Blazers",
+  "away": "Memphis Grizzlies",
+  "date": "2026-12-05",
+  "set_at": "2026-12-05T13:13+00:00"
  }
 }
