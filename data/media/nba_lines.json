@@ -742,5 +742,61 @@
   "away": "Memphis Grizzlies",
   "date": "2026-12-05",
   "set_at": "2026-12-05T13:13+00:00"
+ },
+ "24975406": {
+  "line": 220.5,
+  "model_total": 220.4,
+  "home": "Houston Rockets",
+  "away": "Phoenix Suns",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975407": {
+  "line": 220.5,
+  "model_total": 220.7,
+  "home": "Utah Jazz",
+  "away": "Milwaukee Bucks",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975408": {
+  "line": 218.5,
+  "model_total": 218.1,
+  "home": "Cleveland Cavaliers",
+  "away": "Orlando Magic",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975409": {
+  "line": 211.5,
+  "model_total": 211.3,
+  "home": "New York Knicks",
+  "away": "Washington Wizards",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975410": {
+  "line": 213.5,
+  "model_total": 213.1,
+  "home": "Minnesota Timberwolves",
+  "away": "LA Clippers",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975411": {
+  "line": 224.5,
+  "model_total": 224.8,
+  "home": "Oklahoma City Thunder",
+  "away": "Los Angeles Lakers",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975412": {
+  "line": 222.5,
+  "model_total": 222.7,
+  "home": "Denver Nuggets",
+  "away": "Sacramento Kings",
+  "date": "2026-12-06",
+  "set_at": "2026-12-06T13:17+00:00"
  }
 }
