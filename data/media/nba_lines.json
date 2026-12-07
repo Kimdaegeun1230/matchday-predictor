@@ -798,5 +798,37 @@
   "away": "Sacramento Kings",
   "date": "2026-12-06",
   "set_at": "2026-12-06T13:17+00:00"
+ },
+ "24975413": {
+  "line": 227.5,
+  "model_total": 227.8,
+  "home": "Indiana Pacers",
+  "away": "Miami Heat",
+  "date": "2026-12-07",
+  "set_at": "2026-12-07T13:15+00:00"
+ },
+ "24975414": {
+  "line": 206.5,
+  "model_total": 206.8,
+  "home": "Toronto Raptors",
+  "away": "Charlotte Hornets",
+  "date": "2026-12-07",
+  "set_at": "2026-12-07T13:15+00:00"
+ },
+ "24975415": {
+  "line": 228.5,
+  "model_total": 228.0,
+  "home": "Chicago Bulls",
+  "away": "Brooklyn Nets",
+  "date": "2026-12-07",
+  "set_at": "2026-12-07T13:15+00:00"
+ },
+ "24975416": {
+  "line": 221.5,
+  "model_total": 221.3,
+  "home": "New Orleans Pelicans",
+  "away": "Golden State Warriors",
+  "date": "2026-12-07",
+  "set_at": "2026-12-07T13:15+00:00"
  }
 }
