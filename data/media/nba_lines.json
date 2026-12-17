@@ -894,5 +894,29 @@
   "away": "Atlanta Hawks",
   "date": "2026-12-12",
   "set_at": "2026-12-12T07:43+00:00"
+ },
+ "21718291": {
+  "line": 212.5,
+  "model_total": 212.5,
+  "home": "Indiana Pacers",
+  "away": "Portland Trail Blazers",
+  "date": "2026-12-17",
+  "set_at": "2026-12-17T04:09+00:00"
+ },
+ "21718292": {
+  "line": 214.5,
+  "model_total": 214.2,
+  "home": "Philadelphia 76ers",
+  "away": "Dallas Mavericks",
+  "date": "2026-12-17",
+  "set_at": "2026-12-17T04:09+00:00"
+ },
+ "21718293": {
+  "line": 225.5,
+  "model_total": 225.3,
+  "home": "Denver Nuggets",
+  "away": "Atlanta Hawks",
+  "date": "2026-12-17",
+  "set_at": "2026-12-17T04:09+00:00"
  }
 }
