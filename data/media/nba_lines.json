@@ -918,5 +918,101 @@
   "away": "Atlanta Hawks",
   "date": "2026-12-17",
   "set_at": "2026-12-17T04:09+00:00"
+ },
+ "21718294": {
+  "line": 205.5,
+  "model_total": 205.5,
+  "home": "Charlotte Hornets",
+  "away": "Oklahoma City Thunder",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718296": {
+  "line": 213.5,
+  "model_total": 213.0,
+  "home": "Washington Wizards",
+  "away": "New York Knicks",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718301": {
+  "line": 209.5,
+  "model_total": 209.5,
+  "home": "Toronto Raptors",
+  "away": "Golden State Warriors",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718297": {
+  "line": 208.5,
+  "model_total": 208.3,
+  "home": "Boston Celtics",
+  "away": "Utah Jazz",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718299": {
+  "line": 211.5,
+  "model_total": 211.5,
+  "home": "Brooklyn Nets",
+  "away": "Orlando Magic",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718300": {
+  "line": 215.5,
+  "model_total": 215.2,
+  "home": "Detroit Pistons",
+  "away": "Cleveland Cavaliers",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718295": {
+  "line": 226.5,
+  "model_total": 226.7,
+  "home": "Miami Heat",
+  "away": "LA Clippers",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718302": {
+  "line": 218.5,
+  "model_total": 218.3,
+  "home": "Memphis Grizzlies",
+  "away": "Houston Rockets",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718303": {
+  "line": 218.5,
+  "model_total": 218.3,
+  "home": "Milwaukee Bucks",
+  "away": "Phoenix Suns",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718304": {
+  "line": 214.5,
+  "model_total": 214.5,
+  "home": "Minnesota Timberwolves",
+  "away": "Los Angeles Lakers",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718305": {
+  "line": 224.5,
+  "model_total": 224.3,
+  "home": "New Orleans Pelicans",
+  "away": "Sacramento Kings",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
+ },
+ "21718306": {
+  "line": 223.5,
+  "model_total": 223.2,
+  "home": "San Antonio Spurs",
+  "away": "Chicago Bulls",
+  "date": "2026-12-18",
+  "set_at": "2026-12-18T13:17+00:00"
  }
 }
